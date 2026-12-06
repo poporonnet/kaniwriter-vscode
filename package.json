@@ -55,16 +55,9 @@
           "description": "kanicc instance to use.",
           "default": "https://ceres.epi.it.matsue-ct.ac.jp/compile"
         },
-        "kaniwriter-vscode.customCompilerUrl": {
-          "type": "string",
-          "order": 1,
-          "pattern": "^$|^https?://.+$",
-          "patternErrorMessage": "Enter a valid URL or leave empty.",
-          "description": "Custom URL for kanicc instance to use."
-        },
         "kaniwriter-vscode.writerInstance": {
           "type": "string",
-          "order": 0,
+          "order": 1,
           "enum": [
             "https://kaniwriter.poporon.org",
             "https://ceres.epi.it.matsue-ct.ac.jp/writer",
@@ -83,9 +76,16 @@
           "description": "kaniwriter instance to use.",
           "default": "https://kaniwriter.poporon.org"
         },
+        "kaniwriter-vscode.customCompilerUrl": {
+          "type": "string",
+          "order": 2,
+          "pattern": "^$|^https?://.+$",
+          "patternErrorMessage": "Enter a valid URL or leave empty.",
+          "description": "Custom URL for kanicc instance to use."
+        },
         "kaniwriter-vscode.customWriterUrl": {
           "type": "string",
-          "order": 1,
+          "order": 3,
           "pattern": "^$|^https?://.+$",
           "patternErrorMessage": "Enter a valid URL or leave empty.",
           "description": "Custom URL for kaniwriter instance to use."
