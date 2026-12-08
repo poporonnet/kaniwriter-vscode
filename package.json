@@ -51,13 +51,12 @@
     }
   },
   "scripts": {
-    "vscode:prepublish": "pnpm run compile",
-    "compile": "tsc -p ./",
-    "watch": "tsc -watch -p ./",
-    "pretest": "pnpm run compile && pnpm run check",
+    "build": "tsdown",
+    "watch": "tsdown --watch",
+    "pretest": "pnpm run build && pnpm run check",
     "check": "biome check --write",
     "test": "vscode-test",
-    "package": "vsce package",
+    "package": "pnpm run build && vsce package --no-dependencies",
     "check:ci": "biome ci && tsc -p ./ --noEmit"
   },
   "devDependencies": {
@@ -68,6 +67,7 @@
     "@vscode/test-cli": "0.0.15",
     "@vscode/test-electron": "3.1.0",
     "@vscode/vsce": "3.9.2",
+    "tsdown": "0.23.8",
     "typescript": "5.9.3"
   },
   "devEngines": {
