@@ -4,9 +4,8 @@
   "compilerOptions": {
     "module": "Node16",
     "target": "ES2022",
-    "outDir": "out",
     "lib": ["ES2022"],
-    "sourceMap": true,
+    "noEmit": true,
     "rootDir": "src",
     "strict": true
   }

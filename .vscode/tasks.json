@@ -5,7 +5,7 @@
   "tasks": [
     {
       "type": "npm",
-      "script": "watch",
+      "script": "build", // TODO: tsdown watchを使う
       "problemMatcher": "$tsc-watch",
       "isBackground": true,
       "presentation": {
