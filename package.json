@@ -51,24 +51,33 @@
     }
   },
   "scripts": {
-    "vscode:prepublish": "pnpm run compile",
-    "compile": "tsc -p ./",
-    "watch": "tsc -watch -p ./",
-    "pretest": "pnpm run compile && pnpm run check",
+    "build": "tsdown",
+    "watch": "tsdown --watch",
+    "pretest": "pnpm run build && pnpm run check",
     "check": "biome check --write",
     "test": "vscode-test",
-    "package": "vsce package",
-    "check:ci": "biome ci && tsc -p ./ --noEmit"
+    "package": "pnpm run build && vsce package --no-dependencies",
+    "check:ci": "biome ci && tsc -p ./"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
     "@types/mocha": "10.0.10",
-    "@types/node": "24.x",
-    "@types/vscode": "1.146.0",
+    "@types/node": "22.x",
+    "@types/vscode": "1.106.1",
     "@vscode/test-cli": "0.0.15",
     "@vscode/test-electron": "3.1.0",
     "@vscode/vsce": "3.9.2",
+    "tsdown": "0.23.8",
     "typescript": "5.9.3"
   },
-  "packageManager": "pnpm@11.29.0+sha512.d913f9b37cd5fe6780052e809774edabb7bdcf69a6e6d9b8fd3b38bc052fa8a7d891b6c201a38fb504a07ffce2e5e8c262ef54fb8f57db62f22d353a30bc8a96"
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "22.22.0"
+    },
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.29.0+sha512.d913f9b37cd5fe6780052e809774edabb7bdcf69a6e6d9b8fd3b38bc052fa8a7d891b6c201a38fb504a07ffce2e5e8c262ef54fb8f57db62f22d353a30bc8a96"
+    }
+  }
 }
