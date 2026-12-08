@@ -7,7 +7,7 @@
   },
   "files": {
     "ignoreUnknown": false,
-    "includes": ["**", "!**/node_modules", "!**/out", "!pnpm-lock.yaml"]
+    "includes": ["**", "!**/node_modules", "!**/out", "!**/*.yaml", "!**/*.md"]
   },
   "formatter": {
     "enabled": true,
