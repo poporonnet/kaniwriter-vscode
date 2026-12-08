@@ -57,7 +57,7 @@
     "check": "biome check --write",
     "test": "vscode-test",
     "package": "pnpm run build && vsce package --no-dependencies",
-    "check:ci": "biome ci && tsc -p ./ --noEmit"
+    "check:ci": "biome ci && tsc -p ./"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
