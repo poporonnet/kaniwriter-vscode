@@ -67,7 +67,7 @@
     "@vscode/test-cli": "0.0.15",
     "@vscode/test-electron": "3.1.0",
     "@vscode/vsce": "4.1.1",
-    "tsdown": "0.23.8",
+    "tsdown": "0.23.9",
     "typescript": "7.0.2"
   },
   "devEngines": {
