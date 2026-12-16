@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/poporonnet/kaniwriter-vscode/compare/v0.3.0...v0.4.0) (2026-12-16)
+
+
+### Features
+
+* 設定方法を改善し、kaniwriter のデフォルト URL を kaniwriter.poporon.org に変更 ([#170](https://github.com/poporonnet/kaniwriter-vscode/issues/170)) ([d77cafc](https://github.com/poporonnet/kaniwriter-vscode/commit/d77cafc18f0fdb45d9129454786d1d360dfe26c5))
+
 ## [0.3.0](https://github.com/poporonnet/kaniwriter-vscode/compare/v0.2.0...v0.3.0) (2025-11-25)
 
 
